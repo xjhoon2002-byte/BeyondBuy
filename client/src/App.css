@@ -1,0 +1,307 @@
+/* =========================================================
+   Registration page
+   ========================================================= */
+.registration-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+}
+
+.reg-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 28px;
+  background: white;
+  border-bottom: 1px solid var(--border);
+}
+
+.reg-logo {
+  height: 28px;
+}
+
+.reg-brand {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-h);
+}
+
+.reg-main {
+  flex: 1;
+  padding-top: 48px;
+  padding-bottom: 48px;
+}
+
+/* ---------- left intro ---------- */
+.reg-intro {
+  margin-bottom: 28px;
+}
+
+.reg-eyebrow {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--brand);
+  margin-bottom: 18px;
+}
+
+.reg-tagline {
+  font-size: 2rem;
+  line-height: 1.25;
+  margin: 0 0 18px;
+}
+
+.reg-lead {
+  font-size: 0.9rem;
+  margin-bottom: 22px;
+  max-width: 300px;
+}
+
+.reg-points {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 22px;
+}
+
+.reg-points li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-h);
+  margin-bottom: 12px;
+}
+
+.reg-points svg {
+  color: var(--brand);
+  flex-shrink: 0;
+}
+
+.reg-caption {
+  font-size: 0.75rem;
+}
+
+/* ---------- card ---------- */
+.registration-box {
+  background-color: white;
+  padding: 32px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+
+.registration-box h2 {
+  font-size: 1.5rem;
+}
+
+.reg-sub {
+  font-size: 0.8rem;
+  margin-bottom: 24px;
+}
+
+.registration-box .form-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-h);
+  margin-bottom: 6px;
+}
+
+.registration-box .form-control {
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background-color: #fafaf9;
+  font-size: 0.85rem;
+}
+
+.registration-box .form-control:focus {
+  border-color: var(--brand);
+  box-shadow: 0 0 0 3px rgba(11, 93, 79, 0.15);
+}
+
+.registration-box .form-control.field-error {
+  border-color: var(--danger);
+  background-color: white;
+}
+
+.error-text {
+  color: var(--danger);
+  font-size: 0.72rem;
+  margin-top: 6px;
+}
+
+.password-hint {
+  font-size: 0.72rem;
+  margin: 4px 0 18px;
+}
+
+.terms-check {
+  font-size: 0.8rem;
+  margin-bottom: 18px;
+}
+
+.terms-check .form-check-input:checked {
+  background-color: var(--brand);
+  border-color: var(--brand);
+}
+
+.terms-check a,
+.reg-signin a {
+  color: var(--brand);
+  text-decoration: none;
+}
+
+.terms-check a:hover,
+.reg-signin a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- banner + button ---------- */
+.form-banner {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  background-color: var(--danger-bg);
+  border: 1px solid #f3d3d0;
+  color: var(--danger);
+  font-size: 0.8rem;
+  padding: 14px 16px;
+  margin-bottom: 18px;
+}
+
+.form-banner p {
+  color: var(--text);
+}
+
+.banner-icon {
+  margin-top: 3px;
+  flex-shrink: 0;
+}
+
+.btn-register {
+  background-color: var(--brand);
+  border-color: var(--brand);
+  color: white;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.btn-register:hover,
+.btn-register:focus,
+.btn-register:active {
+  background-color: var(--brand-dark) !important;
+  border-color: var(--brand-dark) !important;
+  color: white !important;
+}
+
+.reg-signin {
+  font-size: 0.8rem;
+  margin-top: 22px;
+}
+
+
+/* =========================================================
+   Login page (reuses the registration styles above)
+   ========================================================= */
+.login-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.forgot-link {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--brand);
+  text-decoration: none;
+}
+
+.forgot-link:hover {
+  text-decoration: underline;
+}
+
+.registration-box .neutral-link {
+  color: var(--text-h);
+}
+
+.btn-icon {
+  margin-right: 8px;
+  font-size: 0.75rem;
+}
+
+.link-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  margin-top: 6px;
+  font-size: 0.75rem;
+  color: var(--text);
+}
+
+.link-btn:hover {
+  color: var(--brand);
+}
+
+.form-banner-success {
+  background-color: #e8f4f1;
+  border-color: #c5e2db;
+  color: var(--brand);
+}
+
+.admin-section {
+  border-top: 1px solid var(--border);
+  margin-top: 22px;
+  padding-top: 18px;
+}
+
+.admin-title {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-h);
+  margin-bottom: 10px;
+}
+
+.btn-admin {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-h);
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.btn-admin svg {
+  color: var(--brand);
+}
+
+.btn-admin:hover {
+  background: var(--bg);
+  color: var(--text-h);
+}
+
+/* ---------- footer ---------- */
+.reg-footer {
+  padding: 18px 28px;
+  font-size: 0.75rem;
+}
+
+@media (max-width: 576px) {
+  .registration-box {
+    padding: 22px;
+  }
+  .reg-header,
+  .reg-footer {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+}
