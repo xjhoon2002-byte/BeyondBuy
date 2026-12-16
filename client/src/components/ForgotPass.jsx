@@ -15,6 +15,7 @@ const ForgotPass = () => {
     const {isLoading,isError,message}=useSelector((state)=>state.user);
     const dispatch=useDispatch();
     const [isSent,setIsSent]=useState(false);
+    const [localMode,setLocalMode]=useState(false);
 
     const handleForgotPass=async(values,{resetForm})=>{
         dispatch(resetStatus());
@@ -22,6 +23,7 @@ const ForgotPass = () => {
         const result=await dispatch(forgotPassword({email}));
         if(forgotPassword.fulfilled.match(result)){
             resetForm();
+            setLocalMode(result.payload.deliveryMode === "console");
             setIsSent(true);
         }
     }
@@ -57,8 +59,8 @@ const ForgotPass = () => {
                                         <Alert color="success" className='form-banner form-banner-success'>
                                             <FaCheckCircle className='banner-icon'/>
                                             <div>
-                                                <strong>Check your email</strong>
-                                                <p>If an account exists with this email address, you will receive a password reset link.</p>
+                                                <strong>{localMode ? "Check the server terminal" : "Check your email"}</strong>
+                                                <p>{localMode ? "If an account exists, a local password reset link is printed in the server terminal. No email is sent in test mode." : "If an account exists with this email address, you will receive a password reset link."}</p>
                                             </div>
                                         </Alert>
                                     )}
