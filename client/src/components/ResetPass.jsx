@@ -15,7 +15,8 @@ const ResetPass = () => {
     const {isLoading,isError,message}=useSelector((state)=>state.user);
     const dispatch=useDispatch();
     const [searchParams]=useSearchParams();
-    const token=searchParams.get("token");
+    const rawToken=searchParams.get("token");
+    const token=rawToken && /^[a-f0-9]{64}$/.test(rawToken) ? rawToken : null;
     const [isReset,setIsReset]=useState(false);
 
     useEffect(()=>{
