@@ -19,11 +19,14 @@ const createAdmin=async()=>{
         user.lname=ADMIN_LNAME.trim();
         user.password=hpass;
         user.role="admin";
+        user.emailVerified=true;
+        user.verificationToken=undefined;
+        user.verificationExpires=undefined;
         await user.save();
         console.log(cleanEmail+" already had an account and was promoted to admin with the .env details.");
     }
     else{
-        const newadmin=new UserModel({fname:ADMIN_FNAME.trim(),lname:ADMIN_LNAME.trim(),email:cleanEmail,password:hpass,role:"admin"});
+        const newadmin=new UserModel({fname:ADMIN_FNAME.trim(),lname:ADMIN_LNAME.trim(),email:cleanEmail,password:hpass,role:"admin",emailVerified:true});
         await newadmin.save();
         console.log("Admin account created for "+cleanEmail);
     }
